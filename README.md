@@ -1,6 +1,6 @@
 # Hey, I'm Pallavi 👋
 
-Full Stack Developer | MERN Stack | BTech CSE '27 | Vadodara, India
+Full Stack Developer | MERN Stack | BTech CSE '27 | Gujarat, India
 
 ---
 
