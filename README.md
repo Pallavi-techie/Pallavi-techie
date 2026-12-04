@@ -10,7 +10,7 @@ Full Stack Developer | MERN Stack | BTech CSE '27 | Gujarat, India
 - 🌱 Learning DSA and System Design
 - 💼 Former Full Stack Intern at **B2World (BTOW Pvt. Ltd.)**
 - 🎯 Looking for internship opportunities in Pune / Surat
-- ⚡ Fun fact — I also ride horses 🐴
+
 
 ---
 
